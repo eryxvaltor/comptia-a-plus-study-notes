@@ -116,6 +116,19 @@ Notes follow the 22 modules of the Burning Ice Tech course. Modules 1–10 cover
 
 ---
 
+## Repo Structure
+```
+comptia-a-plus-study-notes/
+├── README.md
+├── notes/
+│   ├── core-1/
+│   │   ├── 01-....md  (modules 1–10)
+│   └── core-2/
+│       ├── 11-....md  (modules 11–22)
+└── practice-exams/
+    └── README.md
+```
+
 ## Maintained By
 
 Maintained by **Eryx Valtor**.
