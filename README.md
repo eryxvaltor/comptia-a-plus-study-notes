@@ -75,7 +75,7 @@ Notes follow the 22 modules of the Burning Ice Tech course. Modules 1–10 cover
 
 | Module | Topic | Note |
 |---|---|---|
-| 1 | What does an IT Specialist do? | [Open](notes/core-1/01-topic.md) |
+| 1 | What does an IT Specialist do? | [Open](notes/core-1/01-it-specialist-role.md) |
 | 2 | _Topic name_ | [Open](notes/core-1/02-topic.md) |
 | 3 | _Topic name_ | [Open](notes/core-1/03-topic.md) |
 | 4 | _Topic name_ | [Open](notes/core-1/04-topic.md) |
