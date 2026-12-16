@@ -65,8 +65,8 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 | Resource | Details |
 |---|---|
-| **Dark Bird Tech** (main) | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](#) · [Core 2 Playlist](#) |
-| **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](#) |
+| **Dark Bird Tech** (main) | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7loduB-n2WTXw1ipwj5eN7mB6K) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7lodvAv06kvq-imPYiEeXBuRbk) |
+| **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](https://www.linkedin.com/learning/comptia-a-plus-core-2-220-1202-cert-prep/overview) |
 
 ---
 
@@ -78,7 +78,7 @@ Notes follow CompTIA's 22-module structure used in the Dark Bird Tech playlists.
 
 | Module | Topic | Note |
 |---|---|---|
-| 1 | _Topic name_ | [Open](notes/core-1/01-topic.md) |
+| 1 | Troubleshooting | [Open](notes/core-1/01-troubleshooting.md) |
 | 2 | _Topic name_ | [Open](notes/core-1/02-topic.md) |
 | 3 | _Topic name_ | [Open](notes/core-1/03-topic.md) |
 | 4 | _Topic name_ | [Open](notes/core-1/04-topic.md) |
