@@ -30,8 +30,11 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 | **Duration** | 90 minutes | 90 minutes |
 | **Passing Score** | 675 (scale of 100–900) | 700 (scale of 100–900) |
 | **Launch Date** | March 25, 2025 | March 25, 2025 |
+| **Prerequisites** | None | None |
+| **Delivery** | Pearson VUE test center or online | Pearson VUE test center or online |
+| **Certification Validity** | 3 years (renewable through CompTIA's continuing education program or a higher-level CompTIA certification) | |
 
-> Core 1 and Core 2 must be taken from the same version. Always confirm current details on the official CompTIA website.
+> Core 1 and Core 2 must be taken from the same version. Always confirm current details and pricing on the official CompTIA website.
 
 ---
 
@@ -62,20 +65,20 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 | Resource | Details |
 |---|---|
-| **Burning Ice Tech** (main) | YouTube, CompTIA A+ V15 full course (2025), 22 modules covering both cores: [Playlist](https://www.youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq) |
-| **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Course](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) |
+| **Dark Bird Tech** (main) | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](#) · [Core 2 Playlist](#) |
+| **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](#) |
 
 ---
 
 ## Notes
 
-Notes follow the 22 modules of the Burning Ice Tech course. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2.
+Notes follow CompTIA's 22-module structure used in the Dark Bird Tech playlists. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2.
 
 ### Core 1 (220-1201)
 
 | Module | Topic | Note |
 |---|---|---|
-| 1 | What does an IT Specialist do? | [Open](notes/core-1/01-it-specialist-role.md) |
+| 1 | _Topic name_ | [Open](notes/core-1/01-topic.md) |
 | 2 | _Topic name_ | [Open](notes/core-1/02-topic.md) |
 | 3 | _Topic name_ | [Open](notes/core-1/03-topic.md) |
 | 4 | _Topic name_ | [Open](notes/core-1/04-topic.md) |
@@ -109,25 +112,28 @@ Notes follow the 22 modules of the Burning Ice Tech course. Modules 1–10 cover
 
 | Exam | Source | Link |
 |---|---|---|
-| Core 1 (220-1201) Practice Exam 1 | Burning Ice Tech | [Open](#) |
-| Core 1 (220-1201) Practice Exam 2 | _Source_ | [Open](#) |
-| Core 2 (220-1202) Practice Exam 1 | Burning Ice Tech | [Open](#) |
-| Core 2 (220-1202) Practice Exam 2 | _Source_ | [Open](#) |
+| Core 1 (220-1201) Practice Questions | Dark Bird Tech | [Open](#) |
+| Core 2 (220-1202) Practice Questions | Dark Bird Tech | [Open](#) |
+| Core 1 (220-1201) Practice Exam | _Source_ | [Open](#) |
+| Core 2 (220-1202) Practice Exam | _Source_ | [Open](#) |
 
 ---
 
 ## Repo Structure
+
 ```
 comptia-a-plus-study-notes/
 ├── README.md
 ├── notes/
 │   ├── core-1/
-│   │   ├── 01-....md  (modules 1–10)
+│   │   └── 01-....md  (modules 1–10)
 │   └── core-2/
-│       ├── 11-....md  (modules 11–22)
+│       └── 11-....md  (modules 11–22)
 └── practice-exams/
     └── README.md
 ```
+
+---
 
 ## Maintained By
 
@@ -137,4 +143,4 @@ Maintained by **Eryx Valtor**.
 
 ## Disclaimer
 
-These notes are for personal study and are not affiliated with or endorsed by CompTIA, Burning Ice Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
+These notes are for personal study and are not affiliated with or endorsed by CompTIA, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
