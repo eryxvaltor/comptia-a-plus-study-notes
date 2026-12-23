@@ -63,48 +63,43 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 ## Study Resources
 
+### Main Resource
+
 | Resource | Details |
 |---|---|
-| **Dark Bird Tech** (main) | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7loduB-n2WTXw1ipwj5eN7mB6K) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7lodvAv06kvq-imPYiEeXBuRbk) |
+| **Professor Messer** | Free video course, organized by exam objective. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb) |
+
+### Additional Resources
+
+| Resource | Details |
+|---|---|
+| **Dark Bird Tech** | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7loduB-n2WTXw1ipwj5eN7mB6K) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7lodvAv06kvq-imPYiEeXBuRbk) |
 | **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](https://www.linkedin.com/learning/comptia-a-plus-core-2-220-1202-cert-prep/overview) |
 
 ---
 
 ## Notes
 
-Notes follow CompTIA's 22-module structure used in the Dark Bird Tech playlists. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2.
+Notes follow the official exam objectives, in the same order as Professor Messer's course. Select a topic to see its objectives.
 
 ### Core 1 (220-1201)
 
-| Module | Topic | Note |
-|---|---|---|
-| 1 | Troubleshooting | [Open](notes/core-1/01-troubleshooting.md) |
-| 2 | _Topic name_ | [Open](notes/core-1/02-topic.md) |
-| 3 | _Topic name_ | [Open](notes/core-1/03-topic.md) |
-| 4 | _Topic name_ | [Open](notes/core-1/04-topic.md) |
-| 5 | _Topic name_ | [Open](notes/core-1/05-topic.md) |
-| 6 | _Topic name_ | [Open](notes/core-1/06-topic.md) |
-| 7 | _Topic name_ | [Open](notes/core-1/07-topic.md) |
-| 8 | _Topic name_ | [Open](notes/core-1/08-topic.md) |
-| 9 | _Topic name_ | [Open](notes/core-1/09-topic.md) |
-| 10 | _Topic name_ | [Open](notes/core-1/10-topic.md) |
+| Domain | Topic | Objectives | Weighting |
+|---|---|---|---|
+| 1.0 | [Mobile Devices](notes/core-1/1.0-mobile-devices/README.md) | 1.1 – 1.3 | 13% |
+| 2.0 | [Networking](notes/core-1/2.0-networking/README.md) | 2.1 – 2.8 | 23% |
+| 3.0 | [Hardware](notes/core-1/3.0-hardware/README.md) | 3.1 – 3.8 | 25% |
+| 4.0 | [Virtualization and Cloud Computing](notes/core-1/4.0-virtualization-and-cloud-computing/README.md) | 4.1 – 4.2 | 11% |
+| 5.0 | [Hardware and Network Troubleshooting](notes/core-1/5.0-hardware-and-network-troubleshooting/README.md) | 5.1 – 5.6 | 28% |
 
 ### Core 2 (220-1202)
 
-| Module | Topic | Note |
-|---|---|---|
-| 11 | _Topic name_ | [Open](notes/core-2/11-topic.md) |
-| 12 | _Topic name_ | [Open](notes/core-2/12-topic.md) |
-| 13 | _Topic name_ | [Open](notes/core-2/13-topic.md) |
-| 14 | _Topic name_ | [Open](notes/core-2/14-topic.md) |
-| 15 | _Topic name_ | [Open](notes/core-2/15-topic.md) |
-| 16 | _Topic name_ | [Open](notes/core-2/16-topic.md) |
-| 17 | _Topic name_ | [Open](notes/core-2/17-topic.md) |
-| 18 | _Topic name_ | [Open](notes/core-2/18-topic.md) |
-| 19 | _Topic name_ | [Open](notes/core-2/19-topic.md) |
-| 20 | _Topic name_ | [Open](notes/core-2/20-topic.md) |
-| 21 | _Topic name_ | [Open](notes/core-2/21-topic.md) |
-| 22 | _Topic name_ | [Open](notes/core-2/22-topic.md) |
+| Domain | Topic | Objectives | Weighting |
+|---|---|---|---|
+| 1.0 | [Operating Systems](notes/core-2/1.0-operating-systems/README.md) | 1.1 – 1.11 | 28% |
+| 2.0 | [Security](notes/core-2/2.0-security/README.md) | 2.1 – 2.11 | 28% |
+| 3.0 | [Software Troubleshooting](notes/core-2/3.0-software-troubleshooting/README.md) | 3.1 – 3.4 | 23% |
+| 4.0 | [Operational Procedures](notes/core-2/4.0-operational-procedures/README.md) | 4.1 – 4.10 | 21% |
 
 ---
 
@@ -126,9 +121,11 @@ comptia-a-plus-study-notes/
 ├── README.md
 ├── notes/
 │   ├── core-1/
-│   │   └── 01-....md  (modules 1–10)
+│   │   └── 1.0-mobile-devices/      (one folder per domain)
+│   │       ├── README.md            (objective list)
+│   │       └── 1.1-laptop-hardware.md
 │   └── core-2/
-│       └── 11-....md  (modules 11–22)
+│       └── 1.0-operating-systems/
 └── practice-exams/
     └── README.md
 ```
@@ -143,4 +140,4 @@ Maintained by **Eryx Valtor**.
 
 ## Disclaimer
 
-These notes are for personal study and are not affiliated with or endorsed by CompTIA, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
+These notes are for personal study and are not affiliated with or endorsed by CompTIA, Professor Messer, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
