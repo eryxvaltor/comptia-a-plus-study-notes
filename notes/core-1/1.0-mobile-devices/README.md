@@ -12,7 +12,7 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 
 | Objective | Topic | Note |
 |---|---|---|
-| 1.1 | Laptop Hardware | [Read](/1.1-laptop-hardware.md) |
+| 1.1 | Laptop Hardware | [Read](1.1-laptop-hardware.md) |
 | 1.2 | Connecting Mobile Devices | _Coming soon_ |
 | 1.2 | Mobile Device Accessories | _Coming soon_ |
 | 1.3 | Mobile Device Networks | _Coming soon_ |
