@@ -14,6 +14,6 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 |---|---|---|
 | 1.1 | Laptop Hardware | [Read](1.1-laptop-hardware.md) |
 | 1.2 | Connecting Mobile Devices | [Read](1.2-connect-mobile-devices.md) |
-| 1.2 | Mobile Device Accessories | _Coming soon_ |
-| 1.3 | Mobile Device Networks | _Coming soon_ |
-| 1.3 | Mobile Device Management | _Coming soon_ |
+| 1.2 | Mobile Device Accessories | [Read](1.2-mobile-device-accessories.md) |
+| 1.3 | Mobile Device Networks | [Read](1.3-mobile-deivde-networks.md) |
+| 1.3 | Mobile Device Management | [Read](1.3-mobile-device-management.md) |
