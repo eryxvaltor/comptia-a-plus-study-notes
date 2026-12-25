@@ -13,7 +13,7 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 | Objective | Topic | Note |
 |---|---|---|
 | 2.1 | Introduction to IP | [Read](2.1-introduction-to-ip.md) |
-| 2.1 | Common Ports | [Read](2.1-common ports.md) |
+| 2.1 | Common Ports | [Read](https://github.com/eryxvaltor/comptia-a-plus-study-notes/blob/main/notes/core-1/2.0-networking/2.1-common%20ports.md) |
 | 2.2 | Wireless Network Technologies | _Coming soon_ |
 | 2.3 | Network Services | _Coming soon_ |
 | 2.4 | DNS Configuration | _Coming soon_ |
