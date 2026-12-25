@@ -1,0 +1,27 @@
+# 2.0 Networking
+
+**Core 1 (220-1201)** · Weighting: **23%**
+
+[← Back to main page](../../../README.md) · [Professor Messer Core 1 Playlist](https://www.youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8)
+
+This is where my notes on networking live. It starts with IP and common ports, then moves through wireless, network services and configuration, and ends with network devices, connection types and tools.
+
+I watch Professor Messer's video for a topic first, then write the note. Links show up in the table as I finish them.
+
+## Topics
+
+| Objective | Topic | Note |
+|---|---|---|
+| 2.1 | Introduction to IP | _Coming soon_ |
+| 2.1 | Common Ports | _Coming soon_ |
+| 2.2 | Wireless Network Technologies | _Coming soon_ |
+| 2.3 | Network Services | _Coming soon_ |
+| 2.4 | DNS Configuration | _Coming soon_ |
+| 2.4 | DHCP | _Coming soon_ |
+| 2.4 | VLANs and VPNs | _Coming soon_ |
+| 2.5 | Network Devices | _Coming soon_ |
+| 2.6 | IPv4 and IPv6 | _Coming soon_ |
+| 2.6 | Assigning IP Addresses | _Coming soon_ |
+| 2.7 | Internet Connection Types | _Coming soon_ |
+| 2.7 | Network Types | _Coming soon_ |
+| 2.8 | Network Tools | _Coming soon_ |
