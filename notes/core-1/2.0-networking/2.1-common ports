@@ -1,0 +1,80 @@
+## Common TCP and UDP Ports
+
+TCP and UDP port numbers identify specific network services during troubleshooting and firewall rule configuration. For A+ study, know both the port/protocol pair and how the service behaves on the wire.
+
+- Firewalls allow or block traffic using TCP/UDP port numbers as matching criteria
+- Know both the protocol/port and the operational role (encryption, direction, stateful vs. stateless)
+![Port Ranges](ports-01-ranges.jpg)
+
+|Protocol|Port(s)|Transport|Primary Role|Security Note|
+|---|---|---|---|---|
+|FTP|20, 21|TCP|File transfer (20 active data, 21 control/admin)|Unencrypted; supports auth or anonymous login|
+|SSH|22|TCP|Encrypted remote CLI administration|Preferred replacement for Telnet|
+|Telnet|23|TCP|Unencrypted remote CLI administration|Sends credentials/data in clear text; avoid|
+|SMTP|25|TCP|Mail transfer between servers (and initial submit)|Historically unencrypted without TLS|
+|DNS|53|UDP|Domain name to IP resolution|Redundant servers common for availability|
+|DHCP|67, 68|UDP|Automatic IP, subnet, gateway, DNS leasing|Supports static reservations (printers, servers)|
+|HTTP|80|TCP|Unencrypted web traffic|Clear text|
+|POP3|110|TCP|Downloads email to a client|Older client retrieval model|
+|NetBIOS-NS|137|UDP|Legacy Windows name service|Pre-direct-IP Windows networking|
+|IMAP (IMAP4)|143|TCP|Multi-client synchronized mailbox management|Folders and state sync across devices|
+|NetBIOS-SSN|139|TCP|Legacy Windows session/file transfer|Older Windows environments|
+|LDAP|389|TCP|Directory queries/auth (e.g., Active Directory)|Uses `dc`, `ou`, `cn` hierarchy; LDAPS for TLS|
+|HTTPS|443|TCP|Encrypted web traffic|Standard for modern browser traffic|
+|SMB / CIFS|445|TCP|Direct Windows file/print sharing (NetBIOS-less)|Modern Windows IP-direct transport|
+|RDP|3389|TCP|Remote desktop/application control|Cross-platform clients access Windows hosts|
+
+## File Transfer and Remote Access
+
+### FTP (TCP 20 / 21)
+
+- Generic cross-OS file transfer protocol
+- **TCP 20:** active data transfer; **TCP 21:** control and administration
+- Supports directory listing, upload, download, rename, and delete; may use authenticated or anonymous logins
+
+### SSH vs. Telnet (TCP 22 vs. TCP 23)
+
+- **SSH (TCP 22):** encrypted remote command-line administration
+- **Telnet (TCP 23):** functionally similar CLI access, but unencrypted—blocked in most modern networks
+
+## Email Protocols
+
+|Protocol|Port|Direction / Behavior|
+|---|---|---|
+|SMTP|TCP 25|Sends mail between servers (and initial device submission)|
+|POP3|TCP 110|Pulls messages down to a local client|
+|IMAP4|TCP 143|Keeps folders and read/sync state aligned across multiple clients|
+
+## Name Resolution and Addressing
+
+### DNS (UDP 53)
+
+- Translates FQDNs (for example, `www.professormesser.com`) into IP addresses
+- Deploy multiple DNS servers for redundancy
+
+### DHCP (UDP 67 / 68)
+
+- Automatically assigns IP address, subnet mask, default gateway, and DNS settings from a pool
+- Uses time-based leases (renew or return to pool) and supports reservations for fixed devices like printers or servers
+
+## Web Traffic
+
+- **HTTP (TCP 80):** unencrypted browser traffic
+- **HTTPS (TCP 443):** encrypted browser traffic; dominant today, though legacy HTTP endpoints still appear
+
+## Windows File Sharing and Directory Services
+
+### SMB / CIFS and NetBIOS
+
+- **SMB / CIFS:** Windows file transfers and print queues
+- **NetBIOS:** legacy TCP/IP layer using **UDP 137** (name service) and **TCP 139** (sessions)
+- **Direct SMB (TCP 445):** NetBIOS-less IP-direct Windows communication
+
+![Printer](ports-03-network.png)
+
+### LDAP and Remote Desktop
+
+- **LDAP (TCP 389):** queries directory databases (such as Microsoft Active Directory) structured by organization, organizational unit (`OU`), and common name (`CN`)
+- **RDP (TCP 3389):** remote GUI/application control primarily targeting Windows hosts, with clients available on macOS, Linux, Unix, and mobile OSes
+
+![AD|534](ports-04-ldap.jpg)
