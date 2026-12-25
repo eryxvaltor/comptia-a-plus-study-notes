@@ -14,12 +14,12 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 |---|---|---|
 | 2.1 | Introduction to IP | [Read](2.1-introduction-to-ip.md) |
 | 2.1 | Common Ports | [Read](https://github.com/eryxvaltor/comptia-a-plus-study-notes/blob/main/notes/core-1/2.0-networking/2.1-common%20ports.md) |
-| 2.2 | Wireless Network Technologies | _Coming soon_ |
-| 2.3 | Network Services | _Coming soon_ |
-| 2.4 | DNS Configuration | _Coming soon_ |
-| 2.4 | DHCP | _Coming soon_ |
-| 2.4 | VLANs and VPNs | _Coming soon_ |
-| 2.5 | Network Devices | _Coming soon_ |
+| 2.2 | Wireless Network Technologies | [Read](2.2-wireless-network-technologies.md) |
+| 2.3 | Network Services |[Read](2.3-network-services.md) |
+| 2.4 | DNS Configuration | [Read](2.4-dns-configuration.md) |
+| 2.4 | DHCP | [Read](2.4-dhcp.md) |
+| 2.4 | VLANs and VPNs | [Read](2.4-lan-and-vlan.md) |
+| 2.5 | Network Devices |[Read](2.5-network-devices.md) |
 | 2.6 | IPv4 and IPv6 | _Coming soon_ |
 | 2.6 | Assigning IP Addresses | _Coming soon_ |
 | 2.7 | Internet Connection Types | _Coming soon_ |
