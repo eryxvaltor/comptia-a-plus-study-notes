@@ -20,8 +20,8 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 | 2.4 | DHCP | [Read](2.4-dhcp.md) |
 | 2.4 | VLANs and VPNs | [Read](2.4-lan-and-vlan.md) |
 | 2.5 | Network Devices |[Read](2.5-network-devices.md) |
-| 2.6 | IPv4 and IPv6 | _Coming soon_ |
-| 2.6 | Assigning IP Addresses | _Coming soon_ |
-| 2.7 | Internet Connection Types | _Coming soon_ |
-| 2.7 | Network Types | _Coming soon_ |
+| 2.6 | IPv4 and IPv6 | [Read](2.6-ipv4-and-ipv6.md) |
+| 2.6 | Assigning IP Addresses | [Read](2.6-assigning-ip-aadr.md) |
+| 2.7 | Internet Connection Types | [Read](2.7-internet-connection-types.md) |
+| 2.7 | Network Types | [Read](2.7-network-types.md) |
 | 2.8 | Network Tools | _Coming soon_ |
