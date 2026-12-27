@@ -12,8 +12,8 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 
 | Objective | Topic | Note |
 |---|---|---|
-| 3.1 | Display Types | _Coming soon_ |
-| 3.1 | Display Attributes | _Coming soon_ |
+| 3.1 | Display Types | [Read](3.1-display-types.md) |
+| 3.1 | Display Attributes | [Read](3.1-display-attributes.md) |
 | 3.2 | Network Cables | _Coming soon_ |
 | 3.2 | 568A and 568B Colors | _Coming soon_ |
 | 3.2 | Optical Fiber | _Coming soon_ |
