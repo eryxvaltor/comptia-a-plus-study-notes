@@ -24,4 +24,4 @@ I watch Professor Messer's video for a topic first, then write the note. Links s
 | 2.6 | Assigning IP Addresses | [Read](2.6-assigning-ip-aadr.md) |
 | 2.7 | Internet Connection Types | [Read](2.7-internet-connection-types.md) |
 | 2.7 | Network Types | [Read](2.7-network-types.md) |
-| 2.8 | Network Tools | _Coming soon_ |
+| 2.8 | Network Tools | [Read](2.8-network-tools.md) |
