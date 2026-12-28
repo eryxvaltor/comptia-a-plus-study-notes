@@ -32,9 +32,7 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 | **Launch Date** | March 25, 2025 | March 25, 2025 |
 | **Prerequisites** | None | None |
 | **Delivery** | Pearson VUE test center or online | Pearson VUE test center or online |
-| **Certification Validity** | 3 years (renewable through CompTIA's continuing education program or a higher-level CompTIA certification) | |
-
-> Core 1 and Core 2 must be taken from the same version. Always confirm current details and pricing on the official CompTIA website.
+| **Certification Validity** | 3 years (renewable through CompTIA's continuing education program or a higher-level CompTIA certification) | | Core 1 and Core 2 must be taken from the same version. Always confirm current details and pricing on the official CompTIA website.
 
 ---
 
@@ -67,39 +65,51 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 | Resource | Details |
 |---|---|
-| **Professor Messer** | Free video course, organized by exam objective. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLG49S3nxzAnnes8ZGI-OBlKEukHCX46N8) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb) |
+| **Dark Bird Tech** | YouTube, one playlist of 22 videos, one per module. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2. [Full Playlist](PASTE-PLAYLIST-LINK-HERE) |
 
 ### Additional Resources
 
 | Resource | Details |
 |---|---|
-| **Dark Bird Tech** | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7loduB-n2WTXw1ipwj5eN7mB6K) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7lodvAv06kvq-imPYiEeXBuRbk) |
 | **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](https://www.linkedin.com/learning/comptia-a-plus-core-2-220-1202-cert-prep/overview) |
 
 ---
 
 ## Notes
 
-Notes follow the official exam objectives, in the same order as Professor Messer's course. Select a topic to see its objectives.
+Notes follow the 22-module structure of the playlist. Select a module to see its topics and notes.
 
 ### Core 1 (220-1201)
 
-| Domain | Topic | Objectives | Weighting |
-|---|---|---|---|
-| 1.0 | [Mobile Devices](notes/core-1/1.0-mobile-devices/README.md) | 1.1 – 1.3 | 13% |
-| 2.0 | [Networking](notes/core-1/2.0-networking/README.md) | 2.1 – 2.8 | 23% |
-| 3.0 | [Hardware](notes/core-1/3.0-hardware/README.md) | 3.1 – 3.8 | 25% |
-| 4.0 | [Virtualization and Cloud Computing](notes/core-1/4.0-virtualization-and-cloud-computing/README.md) | 4.1 – 4.2 | 11% |
-| 5.0 | [Hardware and Network Troubleshooting](notes/core-1/5.0-hardware-and-network-troubleshooting/README.md) | 5.1 – 5.6 | 28% |
+| Module | Topic | Note |
+|---|---|---|
+| 1 | What Does an IT Specialist Do? | [Open](notes/core-1/01-what-does-an-it-specialist-do/README.md) |
+| 2 | Motherboards and Connectors | [Open](notes/core-1/02-motherboards-and-connectors/README.md) |
+| 3 | Installing System Devices | [Open](notes/core-1/03-installing-system-devices/README.md) |
+| 4 | Troubleshooting PC Hardware | [Open](notes/core-1/04-troubleshooting-pc-hardware/README.md) |
+| 5 | Comparing Local Networking Hardware | [Open](notes/core-1/05-comparing-local-networking-hardware/README.md) |
+| 6 | Configuring Network Addressing | [Open](notes/core-1/06-configuring-network-addressing/README.md) |
+| 7 | Supporting Network Services | [Open](notes/core-1/07-supporting-network-services/README.md) |
+| 8 | Virtualization and Cloud Concepts | [Open](notes/core-1/08-virtualization-and-cloud-concepts/README.md) |
+| 9 | Supporting Mobile Devices | [Open](notes/core-1/09-supporting-mobile-devices/README.md) |
+| 10 | Supporting Print Devices | [Open](notes/core-1/10-supporting-print-devices/README.md) |
 
 ### Core 2 (220-1202)
 
-| Domain | Topic | Objectives | Weighting |
-|---|---|---|---|
-| 1.0 | [Operating Systems](notes/core-2/1.0-operating-systems/README.md) | 1.1 – 1.11 | 28% |
-| 2.0 | [Security](notes/core-2/2.0-security/README.md) | 2.1 – 2.11 | 28% |
-| 3.0 | [Software Troubleshooting](notes/core-2/3.0-software-troubleshooting/README.md) | 3.1 – 3.4 | 23% |
-| 4.0 | [Operational Procedures](notes/core-2/4.0-operational-procedures/README.md) | 4.1 – 4.10 | 21% |
+| Module | Topic | Note |
+|---|---|---|
+| 11 | Managing Support Procedures | [Open](notes/core-2/11-managing-support-procedures/README.md) |
+| 12 | Configuring Windows | [Open](notes/core-2/12-configuring-windows/README.md) |
+| 13 | Managing Windows | [Open](notes/core-2/13-managing-windows/README.md) |
+| 14 | Supporting Windows | [Open](notes/core-2/14-supporting-windows/README.md) |
+| 15 | Securing Windows | [Open](notes/core-2/15-securing-windows/README.md) |
+| 16 | Installing Operating Systems | [Open](notes/core-2/16-installing-operating-systems/README.md) |
+| 17 | Supporting Other OS | [Open](notes/core-2/17-supporting-other-os/README.md) |
+| 18 | Configuring SOHO Network Security | [Open](notes/core-2/18-configuring-soho-network-security/README.md) |
+| 19 | Managing Security Settings | [Open](notes/core-2/19-managing-security-settings/README.md) |
+| 20 | Supporting Mobile Software | [Open](notes/core-2/20-supporting-mobile-software/README.md) |
+| 21 | Using Data Security | [Open](notes/core-2/21-using-data-security/README.md) |
+| 22 | Implementing Operational Procedures | [Open](notes/core-2/22-implementing-operational-procedures/README.md) |
 
 ---
 
@@ -121,11 +131,11 @@ comptia-a-plus-study-notes/
 ├── README.md
 ├── notes/
 │   ├── core-1/
-│   │   └── 1.0-mobile-devices/      (one folder per domain)
-│   │       ├── README.md            (objective list)
-│   │       └── 1.1-laptop-hardware.md
+│   │   └── 01-what-does-an-it-specialist-do/
+│   │       └── README.md   (modules 1–10)
 │   └── core-2/
-│       └── 1.0-operating-systems/
+│       └── 11-managing-support-procedures/
+│           └── README.md   (modules 11–22)
 └── practice-exams/
     └── README.md
 ```
@@ -140,4 +150,4 @@ Maintained by **Eryx Valtor**.
 
 ## Disclaimer
 
-These notes are for personal study and are not affiliated with or endorsed by CompTIA, Professor Messer, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
+These notes are for personal study and are not affiliated with or endorsed by CompTIA, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
