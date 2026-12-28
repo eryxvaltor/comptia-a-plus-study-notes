@@ -65,7 +65,7 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 | Resource | Details |
 |---|---|
-| **Dark Bird Tech** | YouTube, one playlist of 22 videos, one per module. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2. [Full Playlist](PASTE-PLAYLIST-LINK-HERE) |
+| **BurningIceTech** | YouTube, one playlist of 22 videos, one per module. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2. [Full Playlist](https://www.youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq) |
 
 ### Additional Resources
 
