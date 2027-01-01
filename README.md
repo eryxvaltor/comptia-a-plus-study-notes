@@ -1,6 +1,6 @@
 # CompTIA A+ (220-1201 / 220-1202) Study Notes
 
-Study notes for CompTIA A+ **Core 1 (220-1201)** and **Core 2 (220-1202)**, V15 (1200 series), organized by module in a single repository.
+Study notes for CompTIA A+ **Core 1 (220-1201)** and **Core 2 (220-1202)**, V15 (1200 series), organized by book chapter in a single repository.
 
 ---
 
@@ -32,30 +32,34 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 | **Launch Date** | March 25, 2025 | March 25, 2025 |
 | **Prerequisites** | None | None |
 | **Delivery** | Pearson VUE test center or online | Pearson VUE test center or online |
-| **Certification Validity** | 3 years (renewable through CompTIA's continuing education program or a higher-level CompTIA certification) | | Core 1 and Core 2 must be taken from the same version. Always confirm current details and pricing on the official CompTIA website.
+| **Certification Validity** | 3 years (renewable through CompTIA's continuing education program or a higher-level CompTIA certification) | |
+
+> Core 1 and Core 2 must be taken from the same version. Always confirm current details and pricing on the official CompTIA website.
 
 ---
 
 ## Exam Objectives
 
+The last column shows which chapters of the book cover each domain.
+
 ### Core 1 (220-1201)
 
-| Domain | Title | Weighting |
-|---|---|---|
-| 1.0 | Mobile Devices | 13% |
-| 2.0 | Networking | 23% |
-| 3.0 | Hardware | 25% |
-| 4.0 | Virtualization and Cloud Computing | 11% |
-| 5.0 | Hardware and Network Troubleshooting | 28% |
+| Domain | Title | Weighting | Book Chapters |
+|---|---|---|---|
+| 1.0 | Mobile Devices | 13% | 10 |
+| 2.0 | Networking | 23% | 12–13 |
+| 3.0 | Hardware | 25% | 1–9, 11 |
+| 4.0 | Virtualization and Cloud Computing | 11% | 3, 12 |
+| 5.0 | Hardware and Network Troubleshooting | 28% | 1–13 |
 
 ### Core 2 (220-1202)
 
-| Domain | Title | Weighting |
-|---|---|---|
-| 1.0 | Operating Systems | 28% |
-| 2.0 | Security | 28% |
-| 3.0 | Software Troubleshooting | 23% |
-| 4.0 | Operational Procedures | 21% |
+| Domain | Title | Weighting | Book Chapters |
+|---|---|---|---|
+| 1.0 | Operating Systems | 28% | 14–17 |
+| 2.0 | Security | 28% | 18 |
+| 3.0 | Software Troubleshooting | 23% | 14–18 |
+| 4.0 | Operational Procedures | 21% | 19 |
 
 ---
 
@@ -65,51 +69,43 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 | Resource | Details |
 |---|---|
-| **BurningIceTech** | YouTube, one playlist of 22 videos, one per module. Modules 1–10 cover Core 1 and modules 11–22 cover Core 2. [Full Playlist](https://www.youtube.com/playlist?list=PLc6LqxQFwub_mlYYO4r3MrRKBf-9s84Yq) |
+| **Book** | *Complete A+ Guide to IT Hardware and Software: CompTIA A+ Core 1 and Core 2 Exams (V15)*, 10th Edition, read on O'Reilly |
 
 ### Additional Resources
 
 | Resource | Details |
 |---|---|
+| **Dark Bird Tech** | YouTube, detailed coverage of every objective, plus practice question videos. [Core 1 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7loduB-n2WTXw1ipwj5eN7mB6K) · [Core 2 Playlist](https://www.youtube.com/playlist?list=PLa7kW3w7lodvAv06kvq-imPYiEeXBuRbk) |
 | **Mike Meyers** | LinkedIn Learning, CompTIA A+ course: [Core 1](https://www.linkedin.com/learning/comptia-a-plus-core-1-220-1201-cert-prep/overview) · [Core 2](https://www.linkedin.com/learning/comptia-a-plus-core-2-220-1202-cert-prep/overview) |
 
 ---
 
 ## Notes
 
-Notes follow the 22-module structure of the playlist. Select a module to see its topics and notes.
+I'm following the book from start to finish, so the notes are in chapter order with one file per chapter.
 
-### Core 1 (220-1201)
-
-| Module | Topic | Note |
-|---|---|---|
-| 1 | What Does an IT Specialist Do? | [Open](notes/core-1/01-what-does-an-it-specialist-do/README.md) |
-| 2 | Motherboards and Connectors | [Open](notes/core-1/02-motherboards-and-connectors/README.md) |
-| 3 | Installing System Devices | [Open](notes/core-1/03-installing-system-devices/README.md) |
-| 4 | Troubleshooting PC Hardware | [Open](notes/core-1/04-troubleshooting-pc-hardware/README.md) |
-| 5 | Comparing Local Networking Hardware | [Open](notes/core-1/05-comparing-local-networking-hardware/README.md) |
-| 6 | Configuring Network Addressing | [Open](notes/core-1/06-configuring-network-addressing/README.md) |
-| 7 | Supporting Network Services | [Open](notes/core-1/07-supporting-network-services/README.md) |
-| 8 | Virtualization and Cloud Concepts | [Open](notes/core-1/08-virtualization-and-cloud-concepts/README.md) |
-| 9 | Supporting Mobile Devices | [Open](notes/core-1/09-supporting-mobile-devices/README.md) |
-| 10 | Supporting Print Devices | [Open](notes/core-1/10-supporting-print-devices/README.md) |
-
-### Core 2 (220-1202)
-
-| Module | Topic | Note |
-|---|---|---|
-| 11 | Managing Support Procedures | [Open](notes/core-2/11-managing-support-procedures/README.md) |
-| 12 | Configuring Windows | [Open](notes/core-2/12-configuring-windows/README.md) |
-| 13 | Managing Windows | [Open](notes/core-2/13-managing-windows/README.md) |
-| 14 | Supporting Windows | [Open](notes/core-2/14-supporting-windows/README.md) |
-| 15 | Securing Windows | [Open](notes/core-2/15-securing-windows/README.md) |
-| 16 | Installing Operating Systems | [Open](notes/core-2/16-installing-operating-systems/README.md) |
-| 17 | Supporting Other OS | [Open](notes/core-2/17-supporting-other-os/README.md) |
-| 18 | Configuring SOHO Network Security | [Open](notes/core-2/18-configuring-soho-network-security/README.md) |
-| 19 | Managing Security Settings | [Open](notes/core-2/19-managing-security-settings/README.md) |
-| 20 | Supporting Mobile Software | [Open](notes/core-2/20-supporting-mobile-software/README.md) |
-| 21 | Using Data Security | [Open](notes/core-2/21-using-data-security/README.md) |
-| 22 | Implementing Operational Procedures | [Open](notes/core-2/22-implementing-operational-procedures/README.md) |
+| Chapter | Title | Exam | Domains | Note |
+|---|---|---|---|---|
+| 1 | Introduction to the World of IT | Core 1 | 3.0, 5.0 | [Open](notes/01-introduction-to-the-world-of-it.md) |
+| 2 | Connectivity | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 3 | On the Motherboard | Core 1 | 3.0, 4.0, 5.0 | _Coming soon_ |
+| 4 | Introduction to Configuration | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 5 | Disassembly and Power | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 6 | Memory | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 7 | Storage Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 8 | Video and Multimedia Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 9 | Printers/Multifunction Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 10 | Mobile Devices | Core 1 | 1.0, 5.0 | _Coming soon_ |
+| 11 | Computer Design and Troubleshooting Review | Core 1 | 3.0, 5.0 | _Coming soon_ |
+| 12 | Internet Connectivity, Virtualization, and Cloud Technologies | Core 1 | 2.0, 4.0, 5.0 | _Coming soon_ |
+| 13 | Networking | Core 1 | 2.0, 5.0 | _Coming soon_ |
+| 14 | Introduction to Operating Systems | Core 2 | 1.0, 3.0 | _Coming soon_ |
+| 15 | Introduction to Scripting | Core 2 | 1.0, 3.0 | _Coming soon_ |
+| 16 | Advanced Windows | Core 2 | 1.0, 3.0 | _Coming soon_ |
+| 17 | macOS and Linux Operating Systems | Core 2 | 1.0, 3.0 | _Coming soon_ |
+| 18 | Computer and Network Security | Core 2 | 2.0, 3.0 | _Coming soon_ |
+| 19 | Operational Procedures | Core 2 | 4.0 | _Coming soon_ |
+| A | Subnetting Basics (Appendix) | Core 1 | 2.0 | _Coming soon_ |
 
 ---
 
@@ -124,20 +120,23 @@ Notes follow the 22-module structure of the playlist. Select a module to see its
 
 ---
 
+## Labs
+
+_Coming soon_
+
+---
+
 ## Repo Structure
 
 ```
 comptia-a-plus-study-notes/
 ├── README.md
 ├── notes/
-│   ├── core-1/
-│   │   └── 01-what-does-an-it-specialist-do/
-│   │       └── README.md   (modules 1–10)
-│   └── core-2/
-│       └── 11-managing-support-procedures/
-│           └── README.md   (modules 11–22)
-└── practice-exams/
-    └── README.md
+│   ├── 01-introduction-to-the-world-of-it.md
+│   └── ...                (one file per chapter)
+├── practice-exams/
+│   └── README.md
+└── labs/
 ```
 
 ---
@@ -150,4 +149,4 @@ Maintained by **Eryx Valtor**.
 
 ## Disclaimer
 
-These notes are for personal study and are not affiliated with or endorsed by CompTIA, Dark Bird Tech, or LinkedIn Learning. Always check the official exam objectives on the CompTIA website.
+These notes are for personal study and are not affiliated with or endorsed by CompTIA, Dark Bird Tech, LinkedIn Learning, O'Reilly, or the book's publisher. Always check the official exam objectives on the CompTIA website.
