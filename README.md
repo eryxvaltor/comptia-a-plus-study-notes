@@ -1,6 +1,6 @@
 # CompTIA A+ (220-1201 / 220-1202) Study Notes
 
-Study notes for CompTIA A+ **Core 1 (220-1201)** and **Core 2 (220-1202)**, V15 (1200 series), organized by book chapter in a single repository.
+Study notes for CompTIA A+ **Core 1 (220-1201)** and **Core 2 (220-1202)**, V15 (1200 series), organized by exam domain and book chapter in a single repository.
 
 ---
 
@@ -40,26 +40,24 @@ CompTIA A+ is the industry-standard entry-level certification for IT support rol
 
 ## Exam Objectives
 
-The last column shows which chapters of the book cover each domain.
-
 ### Core 1 (220-1201)
 
 | Domain | Title | Weighting | Book Chapters |
 |---|---|---|---|
-| 1.0 | Mobile Devices | 13% | 10 |
-| 2.0 | Networking | 23% | 12–13 |
-| 3.0 | Hardware | 25% | 1–9, 11 |
-| 4.0 | Virtualization and Cloud Computing | 11% | 3, 12 |
-| 5.0 | Hardware and Network Troubleshooting | 28% | 1–13 |
+| 1.0 | Mobile Devices | 13% | 1–3 |
+| 2.0 | Networking | 23% | 4–11 |
+| 3.0 | Hardware | 25% | 12–20 |
+| 4.0 | Virtualization and Cloud Computing | 11% | 21–22 |
+| 5.0 | Hardware and Network Troubleshooting | 28% | 23–28 |
 
 ### Core 2 (220-1202)
 
 | Domain | Title | Weighting | Book Chapters |
 |---|---|---|---|
-| 1.0 | Operating Systems | 28% | 14–17 |
-| 2.0 | Security | 28% | 18 |
-| 3.0 | Software Troubleshooting | 23% | 14–18 |
-| 4.0 | Operational Procedures | 21% | 19 |
+| 1.0 | Operating Systems | 28% | 29–42 |
+| 2.0 | Security | 28% | 43–52 |
+| 3.0 | Software Troubleshooting | 23% | 53–56 |
+| 4.0 | Operational Procedures | 21% | 57–65 |
 
 ---
 
@@ -69,7 +67,7 @@ The last column shows which chapters of the book cover each domain.
 
 | Resource | Details |
 |---|---|
-| **Book** | *Complete A+ Guide to IT Hardware and Software: CompTIA A+ Core 1 and Core 2 Exams (V15)*, 10th Edition, read on O'Reilly |
+| **Book** | [CompTIA A+ Core 1 (220-1201) and Core 2 (220-1202) Exam Cram, 2nd Edition](https://learning.oreilly.com/library/view/comptia-a-core/9780135447000/), read on O'Reilly |
 
 ### Additional Resources
 
@@ -82,30 +80,28 @@ The last column shows which chapters of the book cover each domain.
 
 ## Notes
 
-I'm following the book from start to finish, so the notes are in chapter order with one file per chapter.
+Select a domain to see its chapters and notes.
 
-| Chapter | Title | Exam | Domains | Note |
-|---|---|---|---|---|
-| 1 | Introduction to the World of IT | Core 1 | 3.0, 5.0 | [Open](notes/01-introduction-to-the-world-of-it.md) |
-| 2 | Connectivity | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 3 | On the Motherboard | Core 1 | 3.0, 4.0, 5.0 | _Coming soon_ |
-| 4 | Introduction to Configuration | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 5 | Disassembly and Power | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 6 | Memory | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 7 | Storage Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 8 | Video and Multimedia Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 9 | Printers/Multifunction Devices | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 10 | Mobile Devices | Core 1 | 1.0, 5.0 | _Coming soon_ |
-| 11 | Computer Design and Troubleshooting Review | Core 1 | 3.0, 5.0 | _Coming soon_ |
-| 12 | Internet Connectivity, Virtualization, and Cloud Technologies | Core 1 | 2.0, 4.0, 5.0 | _Coming soon_ |
-| 13 | Networking | Core 1 | 2.0, 5.0 | _Coming soon_ |
-| 14 | Introduction to Operating Systems | Core 2 | 1.0, 3.0 | _Coming soon_ |
-| 15 | Introduction to Scripting | Core 2 | 1.0, 3.0 | _Coming soon_ |
-| 16 | Advanced Windows | Core 2 | 1.0, 3.0 | _Coming soon_ |
-| 17 | macOS and Linux Operating Systems | Core 2 | 1.0, 3.0 | _Coming soon_ |
-| 18 | Computer and Network Security | Core 2 | 2.0, 3.0 | _Coming soon_ |
-| 19 | Operational Procedures | Core 2 | 4.0 | _Coming soon_ |
-| A | Subnetting Basics (Appendix) | Core 1 | 2.0 | _Coming soon_ |
+### Core 1 (220-1201)
+
+| Domain | Topic | Chapters | Weighting |
+|---|---|---|---|
+| 1.0 | [Mobile Devices](notes/core-1/1.0-mobile-devices/README.md) | 1–3 | 13% |
+| 2.0 | [Networking](notes/core-1/2.0-networking/README.md) | 4–11 | 23% |
+| 3.0 | [Hardware](notes/core-1/3.0-hardware/README.md) | 12–20 | 25% |
+| 4.0 | [Virtualization and Cloud Computing](notes/core-1/4.0-virtualization-and-cloud-computing/README.md) | 21–22 | 11% |
+| 5.0 | [Hardware and Network Troubleshooting](notes/core-1/5.0-hardware-and-network-troubleshooting/README.md) | 23–28 | 28% |
+
+### Core 2 (220-1202)
+
+| Domain | Topic | Chapters | Weighting |
+|---|---|---|---|
+| 1.0 | [Operating Systems](notes/core-2/1.0-operating-systems/README.md) | 29–42 | 28% |
+| 2.0 | [Security](notes/core-2/2.0-security/README.md) | 43–52 | 28% |
+| 3.0 | [Software Troubleshooting](notes/core-2/3.0-software-troubleshooting/README.md) | 53–56 | 23% |
+| 4.0 | [Operational Procedures](notes/core-2/4.0-operational-procedures/README.md) | 57–65 | 21% |
+
+**Exam prep:** [Chapter 66: Getting Ready for the Exams, and Farewell](notes/core-2/66-getting-ready-for-the-exams.md)
 
 ---
 
@@ -132,8 +128,8 @@ _Coming soon_
 comptia-a-plus-study-notes/
 ├── README.md
 ├── notes/
-│   ├── 01-introduction-to-the-world-of-it.md
-│   └── ...                (one file per chapter)
+│   ├── core-1/            (one folder per domain, chapters 1–28)
+│   └── core-2/            (one folder per domain, chapters 29–66)
 ├── practice-exams/
 │   └── README.md
 └── labs/
